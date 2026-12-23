@@ -17,3 +17,5 @@ abstract: >-
   function of Kendall's tau, with maximum relative error 1.20e-7 over
   tau in (-1, 1), an interval-arithmetic bound of 1.25e-7 on
   theta in [0.01, 1e4], and analytic tail bounds below 1e-9.
+doi: "10.5281/zenodo.25583682"
+url: "https://zenodo.org/records/25583682"
