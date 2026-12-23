@@ -1,4 +1,5 @@
 # An explicit formula for the Frank copula parameter from Kendall's tau
+**DOI:** [10.5281/zenodo.25583682](https://zenodo.org/records/25583682)
 
 For the bivariate Frank copula, Kendall's tau is
 $\tau(\theta) = 1 - \frac{4}{\theta}(1 - D_1(\theta))$ with $D_1$ the
